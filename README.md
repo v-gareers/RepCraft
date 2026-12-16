@@ -76,22 +76,4 @@
 └── settings.gradle.kts                 # Project name (RepCraft) and module includes
 ```
 
----
-
-## Getting Started
-
-1. **Clone the repository**
-   ```bash
-   git clone <your-repo-url>
-   cd RepCraft
-   ```
-2. **Open in Android Studio** (Ladybug / Meerkat or newer with JDK 17+ for Gradle) and let Gradle sync, or build from the terminal:
-   ```bash
-   ./gradlew assembleDebug
-   ```
-3. **Install on a connected Android device (via USB debugging):**
-   ```bash
-   ./gradlew installDebug
-   ```
-
-No API keys, `.env` configuration, or Firebase setup are needed to build or run the app.
+-run the app.
