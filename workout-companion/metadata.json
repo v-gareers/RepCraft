@@ -1,6 +1,0 @@
-{
-  "name": "RepCraft",
-  "description": "Privacy-first workout planner, streak tracker, active rest timer, personal records, and weekly weight check-in.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
