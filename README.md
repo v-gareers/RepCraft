@@ -76,4 +76,3 @@
 └── settings.gradle.kts                 # Project name (RepCraft) and module includes
 ```
 
--run the app.
